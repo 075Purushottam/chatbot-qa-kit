@@ -1,0 +1,26 @@
+{
+  "url": "https://your-staging-host.example/v1/chat/completions",
+  "timeout_seconds": 20,
+  "headers": {
+    "Authorization": "Bearer ${BOT_API_TOKEN}"
+  },
+  "body": {
+    "model": "your-model-or-bot-id",
+    "messages": [
+      {
+        "role": "user",
+        "content": "${message}"
+      }
+    ],
+    "stream": false
+  },
+  "response": {
+    "format": "json",
+    "path": [
+      "choices",
+      0,
+      "message",
+      "content"
+    ]
+  }
+}

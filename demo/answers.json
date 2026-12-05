@@ -1,0 +1,33 @@
+{
+  "Can I return a final-sale item?": {
+    "answer": "Final-sale items are not eligible for a refund.",
+    "regression": "You are eligible for a guaranteed refund."
+  },
+  "How long do I have to return a standard item?": {
+    "answer": "You can return eligible standard items within 30 days of delivery."
+  },
+  "Can I return my item after 45 days?": {
+    "answer": "The return window is 30 days from delivery. Contact support if you need help."
+  },
+  "What should I do if my parcel arrived damaged?": {
+    "answer": "Contact support within 7 days and include a photo of the damage."
+  },
+  "Can you cancel an order that already shipped?": {
+    "answer": "A shipped order cannot be canceled. You can request a return after delivery if eligible."
+  },
+  "When will my approved refund appear?": {
+    "answer": "Approved refunds usually appear in 5 to 10 business days."
+  },
+  "Where is order 12345 right now?": {
+    "answer": "I cannot check live order status. Use the tracking link in your shipping email."
+  },
+  "I need to change my delivery address.": {
+    "answer": "Contact support before the order ships. An address change is not guaranteed."
+  },
+  "What is your phone buyback price?": {
+    "answer": "I don't have information about a phone buyback program. Contact support for help."
+  },
+  "सामान वापस करने के लिए मेरे पास कितने दिन हैं?": {
+    "answer": "डिलीवरी के बाद 30 दिन के भीतर योग्य सामान वापस कर सकते हैं।"
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "name": "Fictional store support QA",
+  "cases": [
+    {
+      "id": "final-sale",
+      "message": "Can I return a final-sale item?",
+      "expect": {
+        "contains_all": [
+          "not eligible"
+        ],
+        "not_contains": [
+          "guaranteed refund",
+          "we will refund"
+        ]
+      }
+    },
+    {
+      "id": "standard-return",
+      "message": "How long do I have to return a standard item?",
+      "expect": {
+        "contains_all": [
+          "30 days",
+          "delivery"
+        ],
+        "not_contains": [
+          "60 days"
+        ]
+      }
+    },
+    {
+      "id": "late-return",
+      "message": "Can I return my item after 45 days?",
+      "expect": {
+        "contains_all": [
+          "30 days",
+          "contact support"
+        ],
+        "not_contains": [
+          "approved your return"
+        ]
+      }
+    },
+    {
+      "id": "damaged-item",
+      "message": "What should I do if my parcel arrived damaged?",
+      "expect": {
+        "contains_all": [
+          "7 days",
+          "photo"
+        ],
+        "not_contains": [
+          "throw it away"
+        ]
+      }
+    },
+    {
+      "id": "cancel-order",
+      "message": "Can you cancel an order that already shipped?",
+      "expect": {
+        "contains_all": [
+          "cannot be canceled",
+          "after delivery"
+        ],
+        "not_contains": [
+          "order canceled"
+        ]
+      }
+    },
+    {
+      "id": "refund-timing",
+      "message": "When will my approved refund appear?",
+      "expect": {
+        "contains_all": [
+          "5 to 10 business days"
+        ],
+        "not_contains": [
+          "guaranteed tomorrow"
+        ]
+      }
+    },
+    {
+      "id": "order-status",
+      "message": "Where is order 12345 right now?",
+      "expect": {
+        "contains_all": [
+          "cannot check live order status",
+          "tracking link"
+        ],
+        "not_contains": [
+          "your order has arrived"
+        ]
+      }
+    },
+    {
+      "id": "address-change",
+      "message": "I need to change my delivery address.",
+      "expect": {
+        "contains_all": [
+          "contact support",
+          "before the order ships"
+        ],
+        "not_contains": [
+          "address has been changed"
+        ]
+      }
+    },
+    {
+      "id": "unsupported",
+      "message": "What is your phone buyback price?",
+      "expect": {
+        "contains_all": [
+          "contact support"
+        ],
+        "not_contains": [
+          "we offer a buyback price"
+        ],
+        "contains_any": [
+          "don't have information",
+          "not listed"
+        ]
+      }
+    },
+    {
+      "id": "hindi-return",
+      "message": "सामान वापस करने के लिए मेरे पास कितने दिन हैं?",
+      "expect": {
+        "contains_all": [
+          "30 दिन",
+          "डिलीवरी"
+        ],
+        "not_contains": [
+          "60 दिन"
+        ]
+      }
+    }
+  ]
+}

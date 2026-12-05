@@ -1,0 +1,20 @@
+{
+  "url": "http://127.0.0.1:8766/api/message",
+  "timeout_seconds": 5,
+  "body": {
+    "input": {
+      "text": "${message}"
+    },
+    "metadata": {
+      "test_case": "${case_id}"
+    }
+  },
+  "response": {
+    "format": "json",
+    "path": [
+      "output",
+      0,
+      "text"
+    ]
+  }
+}

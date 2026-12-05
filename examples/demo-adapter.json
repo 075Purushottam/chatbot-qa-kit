@@ -1,0 +1,13 @@
+{
+  "url": "http://127.0.0.1:8765/chat",
+  "timeout_seconds": 5,
+  "body": {
+    "message": "${message}"
+  },
+  "response": {
+    "format": "json",
+    "path": [
+      "reply"
+    ]
+  }
+}
